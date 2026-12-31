@@ -1,8 +1,10 @@
-# NEMESIS
+# MENACE — CloutTheDev Private Build
 
-**Own your car, to its fullest.**
+**A CloutTheDev private visual edition.**
 
-NEMESIS is an enhanced root interface and package manager for Android-based Gen5W (S5W_M) head units in Hyundai, Kia and Genesis cars. It installs packages and runs privileged commands.
+> This fork changes branding and presentation. Core package IDs, internal paths, privileged components and compatibility checks remain upstream-compatible. Original NEMESIS authorship and AGPL-3.0 terms are retained.
+
+MENACE is a community rebrand of the NEMESIS enhanced root interface and package manager for Android-based Gen5W (S5W_M) head units in Hyundai, Kia and Genesis cars. It installs packages and runs privileged commands.
 
 > [!CAUTION]
 > This software provides full access to the head unit. Meaning any safeguards or such imposed by the manufacturer could be bypassed. Not only installing NEMESIS bears risk of bricking your head unit, but depending on the kind of modification you do to your car, it may affect other driving systems. You are completely responsible for any package you install, any modification you do to your car, while this gives incredible flexibility in changes, it also bears a risk.
