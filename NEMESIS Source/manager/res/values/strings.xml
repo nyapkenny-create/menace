@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">NEMESIS</string>
+    <string name="app_name">MENACE</string>
     <string name="yes">Yes</string>
     <string name="no">No</string>
     <string name="ok">OK</string>
@@ -12,10 +12,10 @@
     <string name="reboot_sum">Restart the head unit</string>
     <string name="reboot_q">Restart the head unit now?</string>
     <string name="rebooting">Restarting the head unit…</string>
-    <string name="wipe">Wipe NEMESIS</string>
-    <string name="wipe_sum">Uninstall all packages and remove NEMESIS from the head unit</string>
+    <string name="wipe">Wipe MENACE</string>
+    <string name="wipe_sum">Uninstall all packages and remove MENACE from the head unit</string>
     <string name="settings">Settings</string>
-    <string name="manager_name">NEMESIS Manager</string>
+    <string name="manager_name">MENACE Manager</string>
     <string name="auto_launch">Auto-launch</string>
     <string name="auto_launch_sum">Apps opened when Android starts and when the screen comes back on</string>
     <string name="use_telematics">Use built-in modem for network services</string>
@@ -23,7 +23,7 @@
     <string name="storage">Storage</string>
     <string name="storage_android">Android</string>
     <string name="storage_used">%1$s used, %2$s free</string>
-    <string name="storage_off">NEMESIS storage is not mounted.</string>
+    <string name="storage_off">MENACE storage is not mounted.</string>
     <string name="storage_packages">Packages</string>
     <string name="storage_other">Other</string>
     <string name="storage_nemesis_sum">LivePatch, logs and downloads</string>
@@ -34,23 +34,23 @@
     <string name="clear_cache">Clear Cache</string>
     <string name="confirm_clear_cache">Clear the system cache?\n\nThis deletes the temporary files of all apps, %s. Settings and sign-ins are kept.</string>
     <string name="check_updates">Check for Updates</string>
-    <string name="checking_updates">Checking for NEMESIS updates…</string>
+    <string name="checking_updates">Checking for MENACE updates…</string>
     <string name="downloading">Downloading…</string>
     <string name="download_bad">The download failed verification and was deleted. Try again.</string>
     <string name="download_cut">The download was cut off. Try again.</string>
     <string name="download_full">There is not enough free space for the download.</string>
     <string name="stick_gone">The USB drive was removed before the package was copied.</string>
     <string name="download_fail">The download failed. Connect to Wi-Fi or a hotspot, or turn on \"Use built-in modem for network services\" in Settings.</string>
-    <string name="update_ready">Update NEMESIS to %s?\n\nIt is downloaded and ready. The head unit restarts when the update is done.</string>
-    <string name="update_downloading">Downloading NEMESIS %s…</string>
-    <string name="update_running">Updating NEMESIS to %s…</string>
-    <string name="update_offline">No NEMESIS update was found on a USB drive, and there was a problem connecting to xwtk.Portal.\n\nConnect to Wi-Fi or a hotspot, or turn on \"Use built-in modem for network services\" in Settings.</string>
-    <string name="update_no_answer">No NEMESIS update was found on a USB drive, and xwtk.Portal is not responding.\n\nTry again later.</string>
-    <string name="update_rebooting">NEMESIS was updated. The head unit is restarting.</string>
+    <string name="update_ready">Update MENACE to %s?\n\nIt is downloaded and ready. The head unit restarts when the update is done.</string>
+    <string name="update_downloading">Downloading MENACE %s…</string>
+    <string name="update_running">Updating MENACE to %s…</string>
+    <string name="update_offline">No MENACE update was found on a USB drive, and there was a problem connecting to xwtk.Portal.\n\nConnect to Wi-Fi or a hotspot, or turn on \"Use built-in modem for network services\" in Settings.</string>
+    <string name="update_no_answer">No MENACE update was found on a USB drive, and xwtk.Portal is not responding.\n\nTry again later.</string>
+    <string name="update_rebooting">MENACE was updated. The head unit is restarting.</string>
     <string name="store">Store</string>
     <string name="store_offline">Unable to reach the Store</string>
     <string name="store_offline_sum">Connect to Wi-Fi or a hotspot, or turn on \"Use built-in modem for network services\" in Settings.</string>
-    <string name="store_silent">The Store is not responding. NEMESIS will keep trying.</string>
+    <string name="store_silent">The Store is not responding. MENACE will keep trying.</string>
     <string name="refresh">Refresh</string>
     <string name="no_connection">No Connection</string>
     <string name="tab_online">Online</string>
@@ -81,10 +81,10 @@
     <string name="uninstalling">Uninstalling…</string>
     <string name="updating">Updating…</string>
     <string name="restoring">Restoring…</string>
-    <string name="wiping">Removal of NEMESIS is in progress.</string>
+    <string name="wiping">Removal of MENACE is in progress.</string>
     <string name="wipe_step_uninstall">Uninstalling %s…</string>
     <string name="wipe_step_restore">Restoring system components…</string>
-    <string name="wipe_step_remove">Removing NEMESIS files…</string>
+    <string name="wipe_step_remove">Removing MENACE files…</string>
     <string name="working">Please wait…</string>
     <string name="engineering">Engineering menu</string>
     <string name="dealer">Dealership menu</string>
@@ -115,20 +115,20 @@
     <string name="confirm_install_named">A package named \"%s\" was found on the USB drive. Install it?\n\nIt is compatible with this head unit.</string>
     <string name="waiting_confirm">Waiting for confirmation</string>
     <string name="invalid">The package on the USB drive is damaged or invalid.</string>
-    <string name="forbidden">This package cannot be updated or uninstalled separately. It is removed only by Wipe NEMESIS.</string>
+    <string name="forbidden">This package cannot be updated or uninstalled separately. It is removed only by Wipe MENACE.</string>
     <string name="result_ok">Operation completed successfully.</string>
     <string name="result_fail">Operation failed.</string>
-    <string name="wipe_q">Wipe NEMESIS?\n\nAll installed packages are removed, then NEMESIS is uninstalled from the system and the head unit restarts.</string>
-    <string name="wipe_q2">Wipe NEMESIS now?\n\nIf you manually changed any head unit options while using NEMESIS (for example USB mode), restore them to their factory state first. Otherwise some functions may not work after NEMESIS is removed.</string>
+    <string name="wipe_q">Wipe NEMESIS?\n\nAll installed packages are removed, then MENACE is uninstalled from the system and the head unit restarts.</string>
+    <string name="wipe_q2">Wipe NEMESIS now?\n\nIf you manually changed any head unit options while using NEMESIS (for example USB mode), restore them to their factory state first. Otherwise some functions may not work after MENACE is removed.</string>
     <string name="wipe_blocked">Uninstall of \"%s\" failed. Resolve the problem with that package first, then wipe again.</string>
-    <string name="wipe_rebooting">NEMESIS was removed. The head unit is restarting.</string>
+    <string name="wipe_rebooting">MENACE was removed. The head unit is restarting.</string>
     <string name="uninstall_blocked">This package is needed by other installed packages. Uninstall these first:%s</string>
-    <string name="confirm_update">Update NEMESIS to %s?\n\nThe head unit restarts when the update is done.</string>
-    <string name="up_to_date">NEMESIS is up to date.</string>
+    <string name="confirm_update">Update MENACE to %s?\n\nThe head unit restarts when the update is done.</string>
+    <string name="up_to_date">MENACE is up to date.</string>
     <string name="confirm_risk">This package is not marked by its developer as compatible with this head unit. Install it anyway?\n\nIt may stop the head unit from working.</string>
     <string name="confirm_uninstall">Uninstall \"%s\"?</string>
     <string name="confirm_stop">Stop \"%s\"?</string>
-    <string name="title">NEMESIS</string>
+    <string name="title">MENACE</string>
     <string name="cancel">Cancel</string>
     <string name="view">View</string>
     <string name="not_now">Not Now</string>
@@ -150,10 +150,10 @@
     <string name="block_ota">Disable OTA system updates</string>
     <string name="block_ota_sum">The car does not look for or download online updates</string>
     <string name="confirm_block_ota">Disable OTA system updates?\n\nThe car stops checking for and downloading online updates, and any update it has already downloaded is deleted.</string>
-    <string name="first_run_note">You can change this later in NEMESIS Manager › Settings.</string>
+    <string name="first_run_note">You can change this later in MENACE Manager › Settings.</string>
     <string name="disable_selinux">Disable SELinux</string>
-    <string name="disable_selinux_sum">Set SELinux to permissive, so system policies do not block NEMESIS</string>
-    <string name="confirm_disable_selinux">Disable SELinux?\n\nThis head unit has SELinux in enforcing mode. NEMESIS needs it set to permissive to modify system components and work properly.</string>
+    <string name="disable_selinux_sum">Set SELinux to permissive, so system policies do not block MENACE</string>
+    <string name="confirm_disable_selinux">Disable SELinux?\n\nThis head unit has SELinux in enforcing mode. MENACE needs it set to permissive to modify system components and work properly.</string>
     <string name="drawer">Shortcut drawer</string>
     <string name="drawer_shortcuts">Shortcuts</string>
     <string name="drawer_empty">No shortcuts yet. Add some under Settings.</string>
@@ -220,16 +220,16 @@
     <string name="health_safe_restarts">Safe mode is on because Android kept restarting. Restart now?\n\nYour packages\' system changes are off. They are tried again at the next restart.</string>
     <string name="health_safe_last">Changed last: %s. If this happens again, try uninstalling it.</string>
     <string name="health_service_q">\"%s\" crashed repeatedly and was stopped. Start it again?</string>
-    <string name="log_nemesis">NEMESIS</string>
+    <string name="log_nemesis">MENACE</string>
     <string name="log_logcat">Logcat</string>
     <!-- Sections and shared words -->
     <string name="advanced">Advanced</string>
     <!-- About -->
-    <string name="donate">Donate to the NEMESIS project</string>
+    <string name="donate">Original project support</string>
     <string name="donate_sum">Scan a code with your phone. On GitHub, tap Sponsor.</string>
     <string name="github">GitHub</string>
     <string name="github_url">github.com/xwtk/hmg_nemesis</string>
-    <string name="qr_github">QR code to NEMESIS on GitHub</string>
+    <string name="qr_github">QR code to MENACE on GitHub</string>
     <string name="portal">xwtk.Portal</string>
     <string name="portal_url">xwtk.cloud/services/nemesis</string>
     <string name="qr_portal">QR code to donate on xwtk.Portal</string>
@@ -303,7 +303,7 @@
     <string name="on_stick">On the USB drive: %s</string>
     <string name="not_for_unit">Not for this head unit</string>
     <string name="risk_note">Its developer does not mark it as compatible with this head unit. Installing it may stop the head unit from working.</string>
-    <string name="syswrite_note">It may modify system components, which could break LivePatch. NEMESIS cannot guarantee a proper cleanup if the package does not handle its own uninstall properly.</string>
+    <string name="syswrite_note">It may modify system components, which could break LivePatch. MENACE cannot guarantee a proper cleanup if the package does not handle its own uninstall properly.</string>
     <string name="damaged">Damaged</string>
     <string name="damaged_row">Damaged, reinstall or uninstall it</string>
     <string name="damaged_title">This package is damaged</string>
@@ -352,7 +352,7 @@
     <string name="auto_launch_none">No apps open automatically</string>
     <string name="auto_launch_one">%s opens when Android starts</string>
     <string name="auto_launch_some">%s open when Android starts</string>
-    <string name="use_telematics_sum">Allows NEMESIS and the apps its packages install to use the built-in modem\'s internet connection. Off by default to prevent connectivity restrictions.</string>
+    <string name="use_telematics_sum">Allows MENACE and the apps its packages install to use the built-in modem\'s internet connection. Off by default to prevent connectivity restrictions.</string>
     <string name="wipe_short">Wipe</string>
     <!-- Advanced -->
     <string name="wifi_none">No Wi-Fi module detected.</string>
@@ -371,6 +371,7 @@
     </plurals>
     <!-- The New Year greeting -->
     <string name="new_year">Happy new year!</string>
-    <string name="new_year_from">Best wishes from the NEMESIS team</string>
+    <string name="new_year_from">Best wishes from the MENACE team</string>
     <string name="new_year_thanks">Thank you!</string>
+    <string name="credit">Developed by CloutTheDev (Private Build)</string>
 </resources>
