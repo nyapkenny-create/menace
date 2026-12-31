@@ -118,8 +118,8 @@
     <string name="forbidden">This package cannot be updated or uninstalled separately. It is removed only by Wipe MENACE.</string>
     <string name="result_ok">Operation completed successfully.</string>
     <string name="result_fail">Operation failed.</string>
-    <string name="wipe_q">Wipe NEMESIS?\n\nAll installed packages are removed, then MENACE is uninstalled from the system and the head unit restarts.</string>
-    <string name="wipe_q2">Wipe NEMESIS now?\n\nIf you manually changed any head unit options while using NEMESIS (for example USB mode), restore them to their factory state first. Otherwise some functions may not work after MENACE is removed.</string>
+    <string name="wipe_q">Wipe MENACE?\n\nAll installed packages are removed, then MENACE is uninstalled from the system and the head unit restarts.</string>
+    <string name="wipe_q2">Wipe MENACE now?\n\nIf you manually changed any head unit options while using MENACE (for example USB mode), restore them to their factory state first. Otherwise some functions may not work after MENACE is removed.</string>
     <string name="wipe_blocked">Uninstall of \"%s\" failed. Resolve the problem with that package first, then wipe again.</string>
     <string name="wipe_rebooting">MENACE was removed. The head unit is restarting.</string>
     <string name="uninstall_blocked">This package is needed by other installed packages. Uninstall these first:%s</string>
